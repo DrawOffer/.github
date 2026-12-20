@@ -53,7 +53,7 @@
 | 长期记忆 | 知识图谱串起简历、岗位、练习和面试，标出还不牢的点 |
 | AI 对话与资料库 | 基于你自己的求职记录提问，面经和笔记参与出题与改简历 |
 
-**在哪里用**：[网页版](https://www.drawoffer.com/assistant) · 微信小程序 · [macOS / Windows 客户端](https://github.com/DrawOffer/drawoffer) · [MCP（Claude、Cursor）](https://github.com/DrawOffer/drawoffer-mcp)
+**在哪里用**：[网页版](https://www.drawoffer.com/assistant) · 微信小程序 · [macOS / Windows 客户端](https://github.com/DrawOffer/drawoffer) · [MCP（Claude、Cursor）](https://github.com/DrawOffer/drawoffer-mcp) · [CLI 命令行](https://github.com/DrawOffer/drawoffer-cli) · [Agent Skills](https://github.com/DrawOffer/drawoffer-skills)
 
 ### 免费中文简历模板
 
@@ -90,9 +90,10 @@
 | --- | --- | --- |
 | [drawoffer](https://github.com/DrawOffer/drawoffer) | macOS（SwiftUI）/ Windows（WinUI 3）原生桌面客户端 | ![](https://img.shields.io/github/stars/DrawOffer/drawoffer?style=flat-square&label=) |
 | [drawoffer-chinese-resume-templates](https://github.com/DrawOffer/drawoffer-chinese-resume-templates) | 57 套免费中文简历模板，附预览图与示例数据 | ![](https://img.shields.io/github/stars/DrawOffer/drawoffer-chinese-resume-templates?style=flat-square&label=) |
-| [drawoffer-skills](https://github.com/DrawOffer/drawoffer-skills) | 简历与求职 Agent Skills：简历诊断、STAR 改写、简历翻译、面试准备 | ![](https://img.shields.io/github/stars/DrawOffer/drawoffer-skills?style=flat-square&label=) |
+| [drawoffer-skills](https://github.com/DrawOffer/drawoffer-skills) | 15 个简历与求职 Agent Skills：诊断、STAR 改写、技能与简介写作、真实面试复盘与工作区联动 | ![](https://img.shields.io/github/stars/DrawOffer/drawoffer-skills?style=flat-square&label=) |
 | [drawoffer-prompts](https://github.com/DrawOffer/drawoffer-prompts) | 求职提示词库：简历诊断、JD 匹配、面试准备与复盘 | ![](https://img.shields.io/github/stars/DrawOffer/drawoffer-prompts?style=flat-square&label=) |
-| [drawoffer-mcp](https://github.com/DrawOffer/drawoffer-mcp) | MCP Server：让 Claude、Cursor 读取你的简历、岗位和投递记录 | ![](https://img.shields.io/github/stars/DrawOffer/drawoffer-mcp?style=flat-square&label=) |
+| [drawoffer-mcp](https://github.com/DrawOffer/drawoffer-mcp) | MCP Server（40 工具 + Resources & Prompts）：读取与管理简历、岗位、投递、面试、面经库、资料集与长期记忆 | ![](https://img.shields.io/github/stars/DrawOffer/drawoffer-mcp?style=flat-square&label=) |
+| [drawoffer-cli](https://github.com/DrawOffer/drawoffer-cli) | 官方命令行工具：终端管理简历、岗位、投递与面试复盘，支持 `--json` 与 MCP 共享凭据 | ![](https://img.shields.io/github/stars/DrawOffer/drawoffer-cli?style=flat-square&label=) |
 | [DrawOffer-Eval](https://github.com/DrawOffer/DrawOffer-Eval) | 长期求职记忆引擎的独立测评 | ![](https://img.shields.io/github/stars/DrawOffer/DrawOffer-Eval?style=flat-square&label=) |
 
 **RAG 与 AI 工程**
@@ -110,7 +111,7 @@
 ## 参与
 
 - 使用中遇到问题或有想法：[提交 Issue](https://github.com/DrawOffer/drawoffer/issues)
-- 想在 AI 助手里直接用 DrawOffer：装上 [drawoffer-mcp](https://github.com/DrawOffer/drawoffer-mcp) 或 [drawoffer-skills](https://github.com/DrawOffer/drawoffer-skills)
+- 想在 AI 助手或终端里直接用 DrawOffer：装上 [drawoffer-mcp](https://github.com/DrawOffer/drawoffer-mcp)、[drawoffer-cli](https://github.com/DrawOffer/drawoffer-cli) 或 [drawoffer-skills](https://github.com/DrawOffer/drawoffer-skills)
 - 觉得有用：给项目点个 Star，让更多同学看到
 
 <div align="center"><sub>© DrawOffer</sub></div>
